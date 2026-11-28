@@ -7,7 +7,7 @@ Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas
 
 Vitória, ES · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
-[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto no v2 e no v3
+[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v2 e na v3
 
 </div>
 
@@ -20,7 +20,7 @@ na Sede**. O produto evoluiu em fases — Google Apps Script, Python e Laravel �
 Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
 setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
 parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens,
-a impressão e a API, com a edição por escopo modelada e testada, ainda sem tela.
+a impressão e a API de leitura, com a edição por escopo modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e cada fase anterior
 continua pública como evidência.
 
@@ -38,18 +38,17 @@ continua pública como evidência.
   <sub>Fase 2 (v2), Python + SQLite: busca, mapa e ficha do contato.</sub>
 </div>
 
-**v3** é a versão atual: Laravel 13 + Blade no mesmo processo que serve HTML e JSON, PostgreSQL e
-CI com Pest, Pint, Larastan, testes de acessibilidade (axe-core, critérios AA) e comparação de
-contrato entre versões. Próximos passos: o mapa
-([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)) e fechar a comparação de
-contatos com a v2. Para revisar código, os pontos de entrada estão na seção
+**v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
+Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a pedido, outro job
+confere se a API da v3 responde no mesmo formato da v2. Próximos passos: o mapa
+([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)) e fechar essa conferência para
+os contatos. Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
-**v2** é a reescrita em Python (só biblioteca padrão): 94 testes, login Google, modo somente-leitura e
-CI em duas configurações. O demo público sai no Render (plano free); o repositório já tem o passo a passo de deploy.
+**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. O demo público, em modo
+somente leitura, sai no Render (plano free); o repositório já tem o passo a passo de deploy.
 
-**v1** é o MVP que deu origem a tudo, feito durante o estágio. O repositório é privado por ser
-código institucional; o estudo de caso está no
+**v1** é o MVP que deu origem a tudo, feito durante o estágio; o estudo de caso das três fases está no
 [README da v2](https://github.com/EnzoMoulin/diretorio-contatos-v2#estudo-de-caso-v1--v2--v3).
 
 ## Será que é golpe?
@@ -72,10 +71,10 @@ pensada para aplicação remota e assíncrona.
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
-No diretório de contatos: testes em todo PR, acessibilidade medida com axe-core (critérios AA) e comparação de contrato entre versões.
+No diretório de contatos: testes e verificação de acessibilidade em todo PR, nas duas versões.
 Nenhum dado real nos repositórios públicos: os demos usam base fictícia e mascarada.
 
 ---
 
 **Contato** · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) ·
-[dadaltoenzo@gmail.com](mailto:dadaltoenzo@gmail.com) · [GitHub](https://github.com/EnzoMoulin)
+[dadaltoenzo@gmail.com](mailto:dadaltoenzo@gmail.com)
