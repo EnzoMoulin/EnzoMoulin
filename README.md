@@ -12,20 +12,21 @@ Vitória, ES · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-
 </div>
 
 Dois anos de estágio no TJES, os últimos cinco meses no Laboratório de Inovação e IA, onde concebi e
-desenvolvi o MVP do diretório institucional de contatos: **1.807 contatos em 69 comarcas e na
-Sede**. O produto evoluiu em fases — Google Apps Script, Python e Laravel — e é o eixo deste perfil.
+desenvolvi, em dupla, o MVP do diretório institucional de contatos: **1.807 contatos em 69 comarcas e
+na Sede**. O produto evoluiu em fases — Google Apps Script, Python e Laravel — e é o eixo deste perfil.
 
 ## Diretório de Contatos
 
 Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
 setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
-parte que lhe cabe — na v2; na v3, as permissões por escopo estão modeladas e o painel está a caminho.
+parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens,
+a impressão e a API, com a edição por escopo modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e cada fase anterior
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Postgres | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2 | em desenvolvimento |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
 | **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 94 testes e testes de navegador no CI | pronto; demo a caminho |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
@@ -37,10 +38,11 @@ continua pública como evidência.
   <sub>Fase 2 (v2), Python + SQLite: busca, mapa e ficha do contato.</sub>
 </div>
 
-**v3** é a versão atual: Laravel 13 + Blade no mesmo processo que serve HTML e JSON, Postgres no
-Neon e CI com Pest, Pint, Larastan, testes de acessibilidade (axe-core, critérios AA) e comparação de
-contrato entre versões. Próximos passos: fechar a comparação de contatos entre as versões e o mapa
-por comarca. Para revisar código, os pontos de entrada estão na seção
+**v3** é a versão atual: Laravel 13 + Blade no mesmo processo que serve HTML e JSON, PostgreSQL e
+CI com Pest, Pint, Larastan, testes de acessibilidade (axe-core, critérios AA) e comparação de
+contrato entre versões. Próximos passos: o mapa
+([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)) e fechar a comparação de
+contatos com a v2. Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
 **v2** é a reescrita em Python (só biblioteca padrão): 94 testes, login Google, modo somente-leitura e
