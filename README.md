@@ -1,40 +1,54 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Enzo Dadalto Moulin — desenvolvedor júnior full stack: PHP, Laravel, Python, JavaScript e SQL" width="100%">
+<img src="assets/banner.png" alt="Enzo Dadalto Moulin — desenvolvedor full stack júnior: PHP, Laravel, Python, JavaScript e SQL. Vitória, ES." width="100%">
 
-**Buscando a primeira vaga CLT júnior** em back-end, front-end ou full stack.<br>
+**Buscando a primeira vaga júnior — CLT ou PJ —** em back-end, front-end ou full stack.<br>
 Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas**.
 
 Vitória, ES · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
-[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto no v2 e no v3
+[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v2 e na v3
 
 </div>
 
-Dois anos de estágio no Laboratório de Inovação e IA do TJES, onde concebi e desenvolvi o MVP do
-diretório institucional de contatos: **1.800+ contatos de 69 comarcas**. O produto evoluiu em fases —
-Google Apps Script, Python e Laravel — e é o eixo deste perfil.
+Dois anos de estágio no TJES, os últimos cinco meses no Laboratório de Inovação e IA, onde concebi e
+desenvolvi, em dupla, o MVP do diretório institucional de contatos: **1.807 contatos em 69 comarcas e
+na Sede**. O produto evoluiu em fases — Google Apps Script, Python e Laravel — e é o eixo deste perfil.
 
 ## Diretório de Contatos
 
-Um produto só, em fases de fundação técnica — não três projetos. Os repositórios ficam separados
-porque a stack muda; cada fase anterior continua pública como evidência.
+Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
+setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
+parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens,
+a impressão e a API de leitura, com a edição por escopo modelada e testada, ainda sem tela.
+Um produto só, em fases: os repositórios ficam separados porque a stack muda, e cada fase anterior
+continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Postgres | listagens por canal com filtro por unidade/setor, folha A4, 444 ramais e APIs REST no contrato da v2 | em desenvolvimento |
-| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, OAuth Google, 94 testes e fumaça Playwright no CI | pronto; demo a caminho |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
+| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 94 testes e testes de navegador no CI | pronto; demo a caminho |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
-**v3** é a versão atual: Laravel 13 + Blade no mesmo processo que serve HTML e JSON, Postgres no
-Neon e CI com Pest, Pint, Larastan, acessibilidade WCAG AA e comparador de contrato. Próximos
-passos: fechar o comparador de `contatos` e o mapa por CEP.
+<div align="center">
+  <a href="https://github.com/EnzoMoulin/diretorio-contatos-v2">
+    <img src="assets/produto-v2.gif" alt="Fase 2 do diretório de contatos: busca, mapa e ficha do contato" width="720">
+  </a>
+  <br>
+  <sub>Fase 2 (v2), Python + SQLite: busca, mapa e ficha do contato.</sub>
+</div>
 
-**v2** é a reescrita em Python só-stdlib: 94 testes, login Google, modo somente-leitura e duas
-pernas de CI. O demo público sai no Render free; o repositório já tem a cartilha de deploy.
+**v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
+Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a pedido, outro job
+confere se a API da v3 responde no mesmo formato da v2. Próximos passos: o mapa
+([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)) e fechar essa conferência para
+os contatos. Para revisar código, os pontos de entrada estão na seção
+[`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
-**v1** é o MVP que deu origem a tudo, feito durante o estágio. O repositório é privado por ser
-código institucional; o estudo de caso está no
+**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. O demo público, em modo
+somente leitura, sai no Render (plano free); o repositório já tem o passo a passo de deploy.
+
+**v1** é o MVP que deu origem a tudo, feito durante o estágio; o estudo de caso das três fases está no
 [README da v2](https://github.com/EnzoMoulin/diretorio-contatos-v2#estudo-de-caso-v1--v2--v3).
 
 ## Será que é golpe?
@@ -57,10 +71,10 @@ pensada para aplicação remota e assíncrona.
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
-Testes automatizados em todo PR, acessibilidade WCAG AA e comparação de contrato entre versões.
+No diretório de contatos: testes e verificação de acessibilidade em todo PR, nas duas versões.
 Nenhum dado real nos repositórios públicos: os demos usam base fictícia e mascarada.
 
 ---
 
 **Contato** · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) ·
-[dadaltoenzo@gmail.com](mailto:dadaltoenzo@gmail.com) · [GitHub](https://github.com/EnzoMoulin)
+[dadaltoenzo@gmail.com](mailto:dadaltoenzo@gmail.com)
