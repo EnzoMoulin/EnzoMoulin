@@ -5,7 +5,7 @@
 **Buscando a primeira vaga júnior — CLT ou PJ —** em back-end, front-end ou full stack.<br>
 Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas**.
 
-Vitória, ES · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
+Vitória, ES · [Demo](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
 [**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v2 e na v3
 
@@ -27,7 +27,7 @@ continua pública como evidência.
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
 | **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
-| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 94 testes e testes de navegador no CI | pronto; demo a caminho |
+| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 94 testes e testes de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
 <div align="center">
@@ -45,8 +45,9 @@ confere se a API da v3 responde no mesmo formato da v2. Próximos passos: o mapa
 os contatos. Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
-**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. O demo público, em modo
-somente leitura, sai no Render (plano free); o repositório já tem o passo a passo de deploy.
+**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. Está no ar em
+[diretorio-contatos-v2.onrender.com](https://diretorio-contatos-v2.onrender.com), em modo somente leitura; no plano free o serviço
+dorme após 15 minutos sem acesso, e o primeiro clique leva cerca de um minuto.
 
 **v1** é o MVP que deu origem a tudo, feito durante o estágio; o estudo de caso das três fases está no
 [README da v2](https://github.com/EnzoMoulin/diretorio-contatos-v2#estudo-de-caso-v1--v2--v3).
