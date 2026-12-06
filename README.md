@@ -32,10 +32,10 @@ continua pública como evidência.
 
 <div align="center">
   <a href="https://github.com/EnzoMoulin/diretorio-contatos-v2">
-    <img src="assets/produto-v2.gif" alt="Painel do demo na fase 2: dashboard com os números do diretório e o registro de alterações, logado como demo-admin" width="720">
+    <img src="assets/produto-v2.gif" alt="Painel do demo da v2: dashboard do gestor com o escopo de Vitória, formulário de solicitação de acesso, meus pedidos, solicitações e usuários" width="720">
   </a>
   <br>
-  <sub>Fase 2 (v2), painel em modo demonstração: dashboard e registro de alterações, sem senha.</sub>
+  <sub>Fase 2 (v2), painel em modo demonstração: dashboard do gestor restrito ao escopo, formulário de solicitação e fila de aprovação, sem senha.</sub>
 </div>
 
 **v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
