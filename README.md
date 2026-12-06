@@ -27,7 +27,7 @@ continua pública como evidência.
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
 | **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
-| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 94 testes e testes de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
+| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 97 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
 <div align="center">
@@ -47,7 +47,9 @@ os contatos. Para revisar código, os pontos de entrada estão na seção
 
 **v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. Está no ar em
 [diretorio-contatos-v2.onrender.com](https://diretorio-contatos-v2.onrender.com), em modo somente leitura; no plano free o serviço
-dorme após 15 minutos sem acesso, e o primeiro clique leva cerca de um minuto.
+dorme após 15 minutos sem acesso, e o primeiro clique leva cerca de um minuto. Para ver o painel, a
+entrada **Acesso administrativo** fica no rodapé da barra lateral da consulta e leva aos dois perfis de
+demonstração (administrador e gestor), sem senha.
 
 **v1** é o MVP que deu origem a tudo, feito durante o estágio; o estudo de caso das três fases está no
 [README da v2](https://github.com/EnzoMoulin/diretorio-contatos-v2#estudo-de-caso-v1--v2--v3).
@@ -72,7 +74,8 @@ pensada para aplicação remota e assíncrona.
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
-No diretório de contatos: testes e verificação de acessibilidade em todo PR, nas duas versões.
+No diretório de contatos: testes em todo PR nas duas versões, acessibilidade da v3 medida com axe-core
+(critérios AA) e conferência do contrato da API entre as fases.
 Nenhum dado real nos repositórios públicos: os demos usam base fictícia e mascarada.
 
 ---
