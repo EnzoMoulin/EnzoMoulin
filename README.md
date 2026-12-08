@@ -7,7 +7,7 @@ Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas
 
 Vitória, ES · [Demo](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
-[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v2 e na v3
+[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v3 e o que já foi entregue
 
 </div>
 
@@ -27,7 +27,7 @@ continua pública como evidência.
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
 | **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
-| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 97 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
+| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
 <div align="center">
