@@ -2,10 +2,10 @@
 
 <img src="assets/banner.png" alt="Enzo Dadalto Moulin — desenvolvedor full stack júnior: PHP, Laravel, Python, JavaScript e SQL. Vitória, ES." width="100%">
 
-**Buscando a primeira vaga júnior — CLT ou PJ —** em back-end, front-end ou full stack.<br>
+**Buscando a primeira vaga como júnior — CLT ou PJ —** em back-end, front-end ou full stack.<br>
 Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas**.
 
-Vitória, ES · [Demo](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
+[Demo do diretório](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
 [**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto e o que já foi entregue, na v2 e na v3
 
@@ -23,7 +23,7 @@ setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que c
 parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens
 por canal, com filtro por comarca, local, unidade ou setor e folha A4 do recorte, o índice reverso
 dos 444 ramais e a API de leitura — a edição por escopo está modelada e testada, ainda sem tela.
-Um produto só, em fases: os repositórios ficam separados porque a stack muda, e cada fase anterior
+Um produto só, em fases: os repositórios ficam separados porque a stack muda, e a v2
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
@@ -42,10 +42,10 @@ continua pública como evidência.
   &nbsp;
 </div>
 
-**v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
-Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a pedido, outro job
-compara a API da v3 com o contrato da v2 e marca a rota pendente em vez de escondê-la — `contatos` e
-`contatos_q` ainda estão nesse caso. Em aberto: o mapa
+**v3** é a versão atual, ainda em desenvolvimento: um só app Laravel serve as telas (Blade) e a API
+(JSON). O CI roda Pest, Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a
+pedido, outro job compara a API da v3 com o contrato da v2 e marca a rota pendente em vez de escondê-la
+— `contatos` e `contatos_q` ainda estão nesse caso. Em aberto: o mapa
 ([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)), a tela de busca com resultados
 agrupados por tipo ([#64](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/64)) e a
 paridade de `contatos` ([#43](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/43)).
@@ -67,6 +67,12 @@ demonstração (administrador e gestor), sem senha.
 [publicado no GitHub Pages](https://enzomoulin.github.io/sera-golpe/)
 ([código](https://github.com/EnzoMoulin/sera-golpe)). Atividade extensionista do curso de ADS (Gran),
 pensada para aplicação remota e assíncrona.
+
+<div align="center">
+  <a href="https://enzomoulin.github.io/sera-golpe/">
+    <img src="assets/sera-golpe.png" alt="Tela inicial do quiz Será que é golpe?: título, explicação das 8 situações do dia a dia e o botão Começar o teste" width="720">
+  </a>
+</div>
 
 ## Stack
 
