@@ -7,42 +7,47 @@ Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas
 
 Vitória, ES · [Demo](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
-[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto na v3 e o que já foi entregue
+[**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto e o que já foi entregue, na v2 e na v3
 
 </div>
 
-Dois anos de estágio no TJES, os últimos cinco meses no Laboratório de Inovação e IA, onde concebi e
-desenvolvi, em dupla, o MVP do diretório institucional de contatos: **1.807 contatos em 69 comarcas e
-na Sede**. O produto evoluiu em fases — Google Apps Script, Python e Laravel — e é o eixo deste perfil.
+Dois anos de estágio no TJES (09/2024–09/2026), os últimos cinco meses no Laboratório de Inovação e
+IA, onde concebi e desenvolvi, em dupla, o MVP do diretório institucional de contatos: **1.807
+contatos em 69 comarcas e na Sede**. O produto evoluiu em fases — Google Apps Script, Python e
+Laravel — e é o eixo deste perfil.
 
 ## Diretório de Contatos
 
 Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
 setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
-parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens,
-a impressão e a API de leitura, com a edição por escopo modelada e testada, ainda sem tela.
+parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens
+por canal, com filtro por comarca, local, unidade ou setor e folha A4 do recorte, o índice reverso
+dos 444 ramais e a API de leitura — a edição por escopo está modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e cada fase anterior
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por unidade/setor, impressão em A4, busca de ramais e API REST no formato da v2, com busca por sinônimos | em desenvolvimento |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por comarca/local/unidade/setor e A4 do recorte, 444 ramais em índice reverso, busca com sinônimos e API REST no formato da v2 — paridade de `contatos` pendente | em desenvolvimento |
 | **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
 <div align="center">
   <a href="https://github.com/EnzoMoulin/diretorio-contatos-v2">
-    <img src="assets/produto-v2.gif" alt="Painel do demo da v2: dashboard do gestor com o escopo de Vitória, formulário de solicitação de acesso, meus pedidos, solicitações e usuários" width="720">
+    <img src="assets/produto-v2.gif" alt="Painel do demo da v2: dashboard com os números do diretório, fila de solicitações de acesso e registro de alterações, logado como demo-admin" width="720">
   </a>
   <br>
-  <sub>Fase 2 (v2), painel em modo demonstração: dashboard do gestor restrito ao escopo, formulário de solicitação e fila de aprovação, sem senha.</sub>
+  <sub>Fase 2 (v2), painel em modo demonstração: dashboard da base inteira, fila de solicitações de acesso e registro de alterações, sem senha.</sub>
 </div>
 
 **v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
 Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a pedido, outro job
-confere se a API da v3 responde no mesmo formato da v2. Próximos passos: o mapa
-([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)) e fechar essa conferência para
-os contatos. Para revisar código, os pontos de entrada estão na seção
+compara a API da v3 com o contrato da v2 e marca a rota pendente em vez de escondê-la — `contatos` e
+`contatos_q` ainda estão nesse caso. Em aberto: o mapa
+([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)), a tela de busca com resultados
+agrupados por tipo ([#64](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/64)) e a
+paridade de `contatos` ([#43](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/43)).
+Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
 **v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. Está no ar em
