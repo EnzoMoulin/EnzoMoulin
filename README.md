@@ -39,6 +39,7 @@ continua pública como evidência.
   <br>
   <sub>Fase 2 (v2), painel em modo demonstração: dashboard da base inteira, fila de solicitações de acesso e registro de alterações, sem senha.</sub>
   <br>
+  &nbsp;
 </div>
 
 **v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
