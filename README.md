@@ -37,8 +37,9 @@ continua pública como evidência.
     <img src="assets/produto-v2.gif" alt="Painel do demo da v2: dashboard com os números do diretório, fila de solicitações de acesso e registro de alterações, logado como demo-admin" width="720">
   </a>
   <br>
-  <br>
   <sub>Fase 2 (v2), painel em modo demonstração: dashboard da base inteira, fila de solicitações de acesso e registro de alterações, sem senha.</sub>
+  <br>
+  &nbsp;
 </div>
 
 **v3** é a versão atual: um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest,
