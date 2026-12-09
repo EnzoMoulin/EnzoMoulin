@@ -70,7 +70,7 @@ pensada para aplicação remota e assíncrona.
 
 <div align="center">
   <a href="https://enzomoulin.github.io/sera-golpe/">
-    <img src="assets/sera-golpe.png" alt="Tela inicial do quiz Será que é golpe?: título, explicação das 8 situações do dia a dia e o botão Começar o teste" width="720">
+    <img src="assets/sera-golpe.gif" alt="Trecho do quiz Será que é golpe?: a tela inicial, a Situação 1 aberta e o retorno de resposta correta" width="720">
   </a>
 </div>
 
