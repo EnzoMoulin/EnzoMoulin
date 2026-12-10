@@ -47,8 +47,9 @@ continua pública como evidência.
 pedido, outro job compara a API da v3 com o contrato da v2 e marca a rota pendente em vez de escondê-la
 — `contatos` e `contatos_q` ainda estão nesse caso. Em aberto: o mapa
 ([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)), a tela de busca com resultados
-agrupados por tipo ([#64](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/64)) e a
-paridade de `contatos` ([#43](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/43)).
+agrupados por tipo ([#64](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/64)), a paridade
+de `contatos` ([#43](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/43)) e o plano de testes
+com rastreabilidade ([#10](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/10)).
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
