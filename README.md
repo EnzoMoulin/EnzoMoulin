@@ -20,15 +20,16 @@ Laravel — e é o eixo deste perfil.
 
 Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
 setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
-parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem as listagens
-por canal, com filtro por comarca, local, unidade ou setor e folha A4 do recorte, o índice reverso
-dos 444 ramais e a API de leitura — a edição por escopo está modelada e testada, ainda sem tela.
+parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem o mapa
+municipal como entrada, a consulta por comarca, local e contato, a busca global, os favoritos, a
+ficha A4 dos setores e os telefones úteis, além do índice dos 444 ramais e da API de leitura. A
+edição por escopo está modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e a v2
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · PostgreSQL | listagens por canal com filtro por comarca/local/unidade/setor e A4 do recorte, 444 ramais em índice reverso, busca com sinônimos e API REST no formato da v2 — paridade de `contatos` pendente | em desenvolvimento |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Alpine · PostgreSQL | consulta pública com mapa municipal protagonista, página do local e ficha do contato, busca global, favoritos, ficha A4, telefones úteis e ordenação por CEP; API REST no formato da v2 | em desenvolvimento — falta o deploy |
 | **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
@@ -44,12 +45,10 @@ continua pública como evidência.
 
 **v3** é a versão atual, ainda em desenvolvimento: um só app Laravel serve as telas (Blade) e a API
 (JSON). O CI roda Pest, Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a
-pedido, outro job compara a API da v3 com o contrato da v2 e marca a rota pendente em vez de escondê-la
-— `contatos` e `contatos_q` ainda estão nesse caso. Em aberto: o mapa
-([#5](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/5)), a tela de busca com resultados
-agrupados por tipo ([#64](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/64)), a paridade
-de `contatos` ([#43](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/43)) e o plano de testes
-com rastreabilidade ([#10](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/10)).
+pedido, outro job compara a API da v3 com o contrato da v2 com `--exigir-completo`; as duas lacunas
+que restam estão declaradas em `docs/paridade-contrato-v2.md`, não escondidas. A consulta pública
+fechou — mapa, comarca, local, contato, busca global, favoritos, ficha A4, telefones úteis e
+ordenação por CEP —, e o que falta é o deploy no Render e o backoffice, adiado.
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
