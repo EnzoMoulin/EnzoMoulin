@@ -22,15 +22,16 @@ Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta
 setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
 parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem o mapa
 municipal como entrada, com pinos de fórum e da Sede, a consulta por comarca, local e contato, a
-busca global paginada por tipo, os favoritos, a ficha A4, os telefones úteis no rail e o "Perto de
-mim" por CEP ou GPS, além do índice dos 444 ramais, das listagens por canal e da API de leitura. A
-edição por escopo está modelada e testada, ainda sem tela.
+busca global paginada por tipo — também por endereço e CEP, com sugestões ao vivo e buscas
+recentes —, os favoritos, a ficha A4 do local e a folha A4 da comarca com recorte por canal, os
+telefones úteis no rail e o "Perto de mim" por CEP ou GPS, além da API de leitura. A edição por
+escopo está modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e a v2
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Alpine · PostgreSQL | consulta pública com mapa municipal protagonista (pinos, Sede e zoom), comarca, local e ficha do contato, busca global paginada por tipo, favoritos, ficha A4, telefones úteis no rail e "Perto de mim" por CEP/GPS; API REST no formato da v2 | em desenvolvimento — falta o deploy ([#92](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/92)) |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Alpine · PostgreSQL | consulta pública com mapa municipal protagonista (pinos, Sede e zoom), comarca, local e ficha do contato, busca global paginada por tipo (inclusive endereço/CEP, com sugestões e recentes), favoritos, ficha A4 do local e folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por CEP/GPS; API REST no formato da v2 | em desenvolvimento — falta o deploy ([#92](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/92)) |
 | **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
@@ -48,8 +49,9 @@ continua pública como evidência.
 (JSON). O CI roda Pest, Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a
 pedido, outro job compara a API da v3 com o contrato da v2 com `--exigir-completo`; as duas lacunas
 que restam estão declaradas em `docs/paridade-contrato-v2.md`, não escondidas. A consulta pública
-fechou — mapa, comarca, local, contato, busca global, favoritos, ficha A4, telefones úteis no
-rail e "Perto de mim" por CEP/GPS —, e o que falta é o deploy no Render
+fechou — mapa, comarca, local, contato, busca global, favoritos, ficha A4 do local, folha A4 da
+comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por CEP/GPS —, e o que
+falta é o deploy no Render
 ([#92](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/92)) e o backoffice, adiado.
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
