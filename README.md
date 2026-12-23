@@ -5,7 +5,7 @@
 **Buscando a primeira vaga como júnior — CLT ou PJ —** em back-end, front-end ou full stack.<br>
 Remota, híbrida ou presencial na Grande Vitória/ES. Também aberto a **freelas**.
 
-[Demo do diretório](https://diretorio-contatos-v2.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
+[Demo do diretório](https://diretorio-contatos-v3.onrender.com) · [LinkedIn](https://www.linkedin.com/in/enzodadaltomoulin) · [E-mail](mailto:dadaltoenzo@gmail.com)
 
 [**Roadmap**](https://github.com/users/EnzoMoulin/projects/3) · o que está aberto e o que já foi entregue, na v2 e na v3
 
@@ -19,20 +19,19 @@ Laravel — e é o eixo deste perfil.
 ## Diretório de Contatos
 
 Reúne telefones, e-mails, WhatsApp e ramais de fóruns e unidades numa consulta só: busca por nome,
-setor ou ramal, mapa do estado, impressão em A4 e uma área de gestão em que cada pessoa edita só a
-parte que lhe cabe. Tudo isso funciona na v2; a v3 refaz o produto em Laravel e já tem o mapa
-municipal como entrada, com pinos de fórum e da Sede, a consulta por comarca, local e contato, a
-busca global paginada por tipo — também por endereço e CEP, com sugestões ao vivo e buscas
-recentes —, os favoritos, a ficha A4 do local e a folha A4 da comarca com recorte por canal, os
-telefones úteis no rail e o "Perto de mim" por CEP ou GPS, além da API de leitura. A edição por
-escopo está modelada e testada, ainda sem tela.
+setor ou ramal, mapa, impressão em A4 e, na v2, uma área de gestão em que cada pessoa edita só a
+parte que lhe cabe. A v3, no ar, refaz o produto em Laravel com o mapa municipal como entrada,
+pinos de fórum e da Sede, a consulta por comarca, local e contato, a busca global paginada por
+tipo — também por endereço e CEP, com sugestões ao vivo e buscas recentes —, favoritos, ficha A4
+do local, folha A4 da comarca com recorte por canal, telefones úteis no rail, "Perto de mim" por
+CEP ou GPS e a API de leitura. A edição por escopo está modelada e testada, ainda sem tela.
 Um produto só, em fases: os repositórios ficam separados porque a stack muda, e a v2
 continua pública como evidência.
 
 | Fase | Stack | O que entrega | Estado |
 |:--|:--|:--|:--|
-| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Alpine · PostgreSQL | consulta pública com mapa municipal protagonista (pinos, Sede e zoom), comarca, local e ficha do contato, busca global paginada por tipo (inclusive endereço/CEP, com sugestões e recentes), favoritos, ficha A4 do local e folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por CEP/GPS; API REST no formato da v2 | em desenvolvimento — falta o deploy ([#92](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/92)) |
-| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | no ar · [demo](https://diretorio-contatos-v2.onrender.com) |
+| **[v3](https://github.com/EnzoMoulin/diretorio-contatos-v3)** | Laravel 13 · Blade · Alpine · PostgreSQL | consulta pública com mapa municipal protagonista (pinos, Sede e zoom), comarca, local e ficha do contato, busca global paginada por tipo (inclusive endereço/CEP, com sugestões e recentes), favoritos, ficha A4 do local e folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por CEP/GPS; API REST no formato da v2 | no ar · [demo](https://diretorio-contatos-v3.onrender.com) |
+| **[v2](https://github.com/EnzoMoulin/diretorio-contatos-v2)** | Python stdlib · SQLite | APIs REST, login Google, 102 testes e fumaça de navegador no CI | fase anterior · demo suspenso em 22/12/2026 |
 | **v1** | Apps Script · Sheets | MVP original, espelho sanitizado e congelado | privado (código institucional) |
 
 <div align="center">
@@ -45,22 +44,23 @@ continua pública como evidência.
   &nbsp;
 </div>
 
-**v3** é a versão atual, ainda em desenvolvimento: um só app Laravel serve as telas (Blade) e a API
-(JSON). O CI roda Pest, Pint, Larastan e testes de acessibilidade (axe-core, critérios AA) em todo PR; a
-pedido, outro job compara a API da v3 com o contrato da v2 com `--exigir-completo`; as duas lacunas
-que restam estão declaradas em `docs/paridade-contrato-v2.md`, não escondidas. A consulta pública
-fechou — mapa, comarca, local, contato, busca global, favoritos, ficha A4 do local, folha A4 da
-comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por CEP/GPS —, e o que
-falta é o deploy no Render
-([#92](https://github.com/EnzoMoulin/diretorio-contatos-v3/issues/92)) e o backoffice, adiado.
+**v3** é a versão atual, no ar em [diretorio-contatos-v3.onrender.com](https://diretorio-contatos-v3.onrender.com):
+um só app Laravel serve as telas (Blade) e a API (JSON). O CI roda Pest, Pint, Larastan e testes de
+acessibilidade (axe-core, critérios AA) em todo PR; a pedido, outro job compara a API da v3 com o
+contrato da v2 com `--exigir-completo`; as duas lacunas que restam estão declaradas em
+`docs/paridade-contrato-v2.md`, não escondidas. A consulta pública
+fechou — mapa, comarca, local, contato, busca global por endereço e CEP, favoritos, ficha A4 do
+local, folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por
+CEP/GPS —, e o que falta é o backoffice, adiado.
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
-**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. Está no ar em
-[diretorio-contatos-v2.onrender.com](https://diretorio-contatos-v2.onrender.com), em modo somente leitura; no plano free o serviço
-dorme após 15 minutos sem acesso, e o primeiro clique leva cerca de um minuto. Para ver o painel, a
-entrada **Acesso administrativo** fica no rodapé da barra lateral da consulta e leva aos dois perfis de
-demonstração (administrador e gestor), sem senha.
+**v2** é a reescrita em Python só com a biblioteca padrão, sem frameworks. O demo público está
+suspenso desde 22/12/2026 — o v3 ocupa o lugar dele no Render free —, e o
+[repositório](https://github.com/EnzoMoulin/diretorio-contatos-v2) guarda o código e as instruções
+para rodar localmente; no plano free o serviço dormia após 15 minutos sem acesso. Para ver o
+painel, a entrada **Acesso administrativo** fica no rodapé da barra lateral da consulta e leva aos
+dois perfis de demonstração (administrador e gestor), sem senha.
 
 **v1** é o MVP que deu origem a tudo, feito durante o estágio; o estudo de caso das três fases está no
 [README da v2](https://github.com/EnzoMoulin/diretorio-contatos-v2#estudo-de-caso-v1--v2--v3).
