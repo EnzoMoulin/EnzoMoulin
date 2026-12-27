@@ -53,10 +53,12 @@ contrato da v2 com `--exigir-completo`; as duas lacunas que restam estão declar
 `docs/paridade-contrato-v2.md`, não escondidas. A consulta pública
 fechou — mapa, comarca, local, contato, busca global por endereço e CEP, favoritos, ficha A4 do
 local, folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por
-CEP/GPS —, e o backoffice `/admin` (Filament 5) também: login próprio, Resources das seis
-entidades, conferência, histórico e fila de pedidos, com autorização por escopo e trilha de cada
-alteração. O benchmark da base sintética 10× mediu as rotas em 26/12/2026 e as quatro otimizações
-da busca entraram no mesmo dia; a suíte está em 378 testes / 2.781 asserções.
+CEP/GPS —, e o backoffice `/admin` (Filament 5) também, aberto para recrutadores com a conta de
+demonstração pública em `/admin/login` (`DEMO` lê o painel inteiro e não grava; só o `ADMIN` edita):
+login próprio, Resources das seis entidades, conferência, histórico e fila de pedidos, com
+autorização por escopo, trilha de cada alteração e os e-mails de Usuários fora do alcance do `DEMO`.
+O benchmark da base sintética 10× mediu as rotas em 26/12/2026 e as quatro otimizações da busca
+entraram no mesmo dia; a suíte está em 379 testes / 2.797 asserções.
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
