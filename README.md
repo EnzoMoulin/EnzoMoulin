@@ -54,11 +54,20 @@ contrato da v2 com `--exigir-completo`; as duas lacunas que restam estão declar
 fechou — mapa, comarca, local, contato, busca global por endereço e CEP, favoritos, ficha A4 do
 local, folha A4 da comarca com recorte por canal, telefones úteis no rail e "Perto de mim" por
 CEP/GPS —, e o backoffice `/admin` (Filament 5) também, aberto para recrutadores com a conta de
-demonstração pública em `/admin/login` (`DEMO` lê o painel inteiro e não grava; só o `ADMIN` edita):
-login próprio, Resources das seis entidades, conferência, histórico e fila de pedidos, com
-autorização por escopo, trilha de cada alteração e os e-mails de Usuários fora do alcance do `DEMO`.
+demonstração pública em `/admin/login` (`DEMO` lê o painel inteiro e não grava; a conta `ADMIN` e o
+papel `EDITOR` editam), com login próprio, Resources das seis entidades, conferência, histórico e
+fila de pedidos, autorização por escopo, trilha de cada alteração e os e-mails de Usuários fora do
+alcance do `DEMO`.
 O benchmark da base sintética 10× mediu as rotas em 26/12/2026 e as quatro otimizações da busca
-entraram no mesmo dia; a suíte está em 379 testes / 2.797 asserções.
+entraram no mesmo dia. Em 28–29/12/2026 a revisão do painel trouxe a **Visão geral** em três blocos,
+os rótulos **Unidades** e **Pedidos de acesso**, o grupo **Canais**, subtítulo e legenda nas nove
+abas, dois temas, a marca da consulta na topbar, a sidebar sem rolagem e a saída do arquivamento do
+banco e das regras públicas. Em 30–31/12/2026 o painel fechou o **papel único `EDITOR`** (o
+`GESTOR_COMARCA` foi absorvido), a gaveta no celular com alvos de 44 px, botão de fechar e campos de
+16 px (sem zoom no iPhone), a marca ancorada no eixo dos ícones da sidebar, a topbar única com um
+selo só, a apresentação pública como "Diretório de contatos · Espírito Santo" com o selo
+"Demonstração · dados fictícios" e a **remediação dos 18 achados da auditoria técnica**; a suíte
+está em 432 testes / 3.091 asserções.
 Para revisar código, os pontos de entrada estão na seção
 [`O que olhar no código`](https://github.com/EnzoMoulin/diretorio-contatos-v3#o-que-olhar-no-código).
 
